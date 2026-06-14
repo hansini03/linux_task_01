@@ -35,7 +35,7 @@ Part B: Basic Navigation Commands
 
 The following commands were executed to understand Linux terminal navigation and system interaction.
 Command| Purpose
-<img width="930" height="177" alt="Screenshot 2026-06-14 191554" src="https://github.com/user-attachments/assets/8abdf4e1-9d8d-43f2-a0da-95269369e162" />
+<img width="1712" height="861" alt="Screenshot 2026-06-14 191024" src="https://github.com/user-attachments/assets/28992672-42d1-4df0-b960-85214d51776d" />
 
 "pwd"| Displays the current working directory.
 "ls"| Lists files and directories in the current location.
@@ -43,8 +43,10 @@ Command| Purpose
 "cd"| Changes the current directory.
 "clear"| Clears the terminal screen.
 "history"| Displays previously executed commands.
+<img width="1349" height="278" alt="Screenshot 2026-06-14 191306" src="https://github.com/user-attachments/assets/f4a64140-32ad-466b-a6e4-167f19d99faf" />
 "whoami"| Shows the username of the currently logged-in user.
 "hostname"| Displays the hostname of the system.
+<img width="968" height="151" alt="Screenshot 2026-06-14 191354" src="https://github.com/user-attachments/assets/8f7fa3c2-56f7-4f85-9fd5-bcb3830275cb" />
 
 Observation
 
@@ -71,6 +73,9 @@ CyberSecurity_Lab
 └── Reports
 
 Commands Used
+<img width="1256" height="414" alt="Screenshot 2026-06-14 191443" src="https://github.com/user-attachments/assets/dd221e13-d82f-497a-8a57-5970c3f06640" />
+<img width="1031" height="163" alt="Screenshot 2026-06-14 191529" src="https://github.com/user-attachments/assets/c2e3d4f2-ebfe-46f0-9497-cd1766073399" />
+
 
 Command| Purpose
 "mkdir"| Creates new directories.
@@ -86,12 +91,14 @@ Directory management helps maintain an organized workspace, making it easier to 
 Part D: File Management
 
 The following files were created within the directory structure:
-
+<img width="930" height="177" alt="Screenshot 2026-06-14 191554" src="https://github.com/user-attachments/assets/3f456280-3eb4-4c97-a1d1-4808b1aab40c" />
 - notes.txt
 - commands.txt
 - report.txt
 
 Commands Used
+<img width="1040" height="257" alt="Screenshot 2026-06-14 191627" src="https://github.com/user-attachments/assets/8b1947c4-2a2d-4335-acf5-505c08c902d2" />
+
 
 Command| Purpose
 "touch"| Creates new empty files.
@@ -116,6 +123,9 @@ Command| Purpose
 "date"| Displays the current system date and time.
 "uptime"| Displays how long the system has been running.
 "pwd"| Displays the current working directory.
+<img width="1674" height="484" alt="Screenshot 2026-06-14 191657" src="https://github.com/user-attachments/assets/1bbc0277-8d34-4bc0-83ba-63ba36b96a4d" />
+
+
 
 Information Recorded
 
